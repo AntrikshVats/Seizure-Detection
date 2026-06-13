@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+torch
+numpy
+mne
+scikit-learn
+captum
+matplotlib

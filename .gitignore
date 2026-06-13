@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+/backend/__pycache__/
+
+# Node modules (frontend)
+/frontend/node_modules/
+
+# Build/dist folders for frontend
+/frontend/dist/
+/frontend/build/
+
+# Environment files
+.env
+.env.local
